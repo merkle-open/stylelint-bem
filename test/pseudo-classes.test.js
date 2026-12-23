@@ -58,6 +58,12 @@ testRule({
 		{
 			code: '.m-select:has(> .a-icon:not(.a-icon--chevron)) {};',
 		},
+		{
+			code: '.a-block:nth-child(2n + 1 of .a-block__item, .a-block--active) {}',
+		},
+		{
+			code: '.a-block:nth-last-child(odd of .a-block__item) {}',
+		},
 	],
 	reject: [
 		{
@@ -75,6 +81,10 @@ testRule({
 		{
 			code: '.a-block:is(:not(.is-link)) {}',
 			message: `Expected class name "is-link" to start with a valid prefix: "a-", "m-", "o-", "l-", "g-", "h-", "state-". (${ruleName})`,
+		},
+		{
+			code: '.a-block:nth-child(2n + 1 of .lead, .a-block__item) {}',
+			message: `Expected class name "lead" to start with a valid prefix: "a-", "m-", "o-", "l-", "g-", "h-", "state-". (${ruleName})`,
 		},
 	],
 });

@@ -34,7 +34,7 @@
   "author": "Merkle Inc.",
   "license": "MIT",
   "dependencies": {
-    "css-selector-parser": "3.3.0",
+    "css-selector-parser": "4.0.0",
     "postcss-resolve-nested-selector": "0.1.7"
   },
   "peerDependencies": {
