@@ -1,3 +1,7 @@
+## 11.2.1
+
+- [fix] update css-selector-parser dependency
+
 ## 11.2.0
 
 - [feat] add support for stylelint v18
