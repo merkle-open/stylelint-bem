@@ -46,11 +46,11 @@
     "eslint-plugin-import": "2.32.0",
     "husky": "9.1.7",
     "jest": "30.5.2",
-    "jest-light-runner": "0.8.2",
+    "jest-light-runner": "0.8.3",
     "jest-preset-stylelint": "10.0.0",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "npm-check-updates": "23.1.1",
-    "stylelint": "18.2.0"
+    "stylelint": "18.3.0"
   },
   "jest": {
     "runner": "jest-light-runner",
